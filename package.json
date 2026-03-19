@@ -1,0 +1,48 @@
+{
+  "name": "mppx-stableyard",
+  "version": "0.1.0",
+  "description": "Stableyard payment method for the Machine Payments Protocol (MPP). Any chain in, any chain out, fiat settlement.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "default": "./dist/client.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "demo:server": "tsx demo/server.ts",
+    "demo:agent": "tsx demo/agent.ts"
+  },
+  "keywords": [
+    "mpp",
+    "mppx",
+    "stableyard",
+    "machine-payments",
+    "cross-chain",
+    "stablecoin",
+    "402",
+    "payment-protocol",
+    "agent-payments"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "mppx": "^0.4.7",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "hono": "^4.7.0",
+    "@hono/node-server": "^1.13.0",
+    "dotenv": "^16.4.0"
+  }
+}
